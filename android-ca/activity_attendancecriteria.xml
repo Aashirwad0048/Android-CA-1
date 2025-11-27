@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    tools:context=".attendancecriteria">
+
+    <ImageView
+        android:id="@+id/ivLogo"
+        android:layout_width="match_parent"
+        android:layout_height="120dp"
+        android:layout_marginBottom="16dp"
+        android:adjustViewBounds="true"
+        android:scaleType="centerInside"
+        android:src="@drawable/img"/>
+
+    <!-- Name -->
+    <TextView
+        android:id="@+id/tvNameLabel"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Name"
+        android:textSize="16sp"
+        android:layout_marginTop="8dp"
+        android:textAlignment="center" />
+
+    <EditText
+        android:id="@+id/etName"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Enter name"
+        android:inputType="textPersonName"
+        android:layout_marginTop="6dp"
+        android:textAlignment="center" />
+
+    <!-- Registration Number -->
+    <TextView
+        android:id="@+id/tvRegLabel"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Registration Number"
+        android:textSize="16sp"
+        android:layout_marginTop="12dp"
+        android:textAlignment="center" />
+
+    <EditText
+        android:id="@+id/etReg"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Enter registration"
+        android:inputType="text"
+        android:layout_marginTop="6dp"
+        android:textAlignment="center" />
+
+    <!-- Total Classes -->
+    <TextView
+        android:id="@+id/tvTotalLabel"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Total Classes"
+        android:textSize="16sp"
+        android:layout_marginTop="12dp"
+        android:textAlignment="center" />
+
+    <EditText
+        android:id="@+id/etTotal"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Enter total classes"
+        android:inputType="number"
+        android:layout_marginTop="6dp"
+        android:textAlignment="center" />
+
+    <!-- Attended Classes -->
+    <TextView
+        android:id="@+id/tvAttendedLabel"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Attended Classes"
+        android:textSize="16sp"
+        android:layout_marginTop="12dp"
+        android:textAlignment="center" />
+
+    <EditText
+        android:id="@+id/etAttended"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Enter attended classes"
+        android:inputType="number"
+        android:layout_marginTop="6dp"
+        android:textAlignment="center" />
+
+    <!-- Check Button -->
+    <Button
+        android:id="@+id/btnCheck"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Check Eligibility"
+        android:layout_marginTop="16dp" />
+
+    <!-- Result TextView (20dp gap from button) -->
+    <TextView
+        android:id="@+id/tvResult"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Check Here"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        android:layout_marginTop="20dp"
+        android:textAlignment="center" />
+
+
+</LinearLayout>
